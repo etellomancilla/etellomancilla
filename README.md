@@ -1,16 +1,40 @@
-## Hi there 👋
+# Enrique Tello
 
-<!--
-**etellomancilla/etellomancilla** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Programming Analyst student from Chile.
+🩺 Medical Technologist transitioning into Cybersecurity.
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📍 Maipú, Santiago, Chile  
+👤 [LinkedIn](https://www.linkedin.com/in/enrique-tello-mancilla-98047b281/)  
+✉️ enriquetellomc2@gmail.com
+
+
+## 🐧 About Me
+
+I'm passionate about cybersecurity, cloud technologies, Linux, networking, and automation. Currently, I'm building a strong foundation through personal projects, certifications, and continuous learning.
+
+## 🚀 Currently Learning
+
+- CompTIA Security+
+- Networking Fundamentals
+- Linux
+- Python for Cybersecurity
+- Web Security
+- Azure & Cloud Security
+
+## 💻 Interests
+
+- Penetration Testing
+- Security Automation
+- Cloud Security
+
+## 🛠️ Technologies
+
+- Python
+- SQL
+- Linux
+- Git & GitHub
+- Azure
+- Docker (Learning)
+
+  
